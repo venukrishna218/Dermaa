@@ -1,0 +1,14 @@
+# Python virtual environment & cache
+backend/skn/
+__pycache__/
+*.pyc
+
+# Large AI model checkpoints
+backend/checkpoints/*.pth
+*.pth
+*.pt
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/

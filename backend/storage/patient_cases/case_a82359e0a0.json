@@ -1,0 +1,109 @@
+{
+    "case_id": "case_a82359e0a0",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_a82359e0a0_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Dermatosis Condition #95",
+        "confidence_score": 0.0481,
+        "differential_diagnosis": [
+            {
+                "condition": "Dermatosis Condition #186",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Secondary visual probability."
+            },
+            {
+                "condition": "Dermatosis Condition #181",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Secondary visual probability."
+            }
+        ],
+        "vision_overruled": false,
+        "clinical_rationale": "Clinical anamnesis is consistent with the primary visual presentation of Dermatosis Condition #95. No overriding acute external contraindications detected.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Has there been previous exposure to similar industrial cleaning chemicals?",
+            "Are lesions presenting on unexposed body sites (e.g., flexural creases)?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Static Formulary)",
+        "status": "Success",
+        "confirmed_diagnosis": "Dermatosis Condition #95",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thinly twice daily.",
+                    "treatment_duration": "7 days",
+                    "clinical_mechanism": "Mild anti-inflammatory support."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Clear epidermal inflammation and resolve acute Dermatosis Condition #95.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thinly twice daily.",
+                    "treatment_duration": "7 days",
+                    "clinical_mechanism": "Mild anti-inflammatory support."
+                }
+            ],
+            "adjunctive_medications": [],
+            "skin_barrier_protocol": [
+                "Apply hypoallergenic petrolatum-based emollient twice daily."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Avoid mechanical friction and direct chemical contact."
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid spreading of erythema beyond the original margin.",
+                "Development of honey-colored crusting or purulent exudate (secondary impetiginization).",
+                "Systemic signs including fever, chills, or facial swelling."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Dermatosis Condition #95",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

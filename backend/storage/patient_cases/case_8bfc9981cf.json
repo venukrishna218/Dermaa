@@ -1,0 +1,158 @@
+{
+    "case_id": "case_8bfc9981cf",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_8bfc9981cf_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 1014.93,
+        "erythema_index": 142.33,
+        "melanin_index": -20.77,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0446,
+                "confidence_pct": "4.46%"
+            },
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0323,
+                "confidence_pct": "3.23%"
+            },
+            {
+                "class_id": 161,
+                "disease_name": "Dermatosis Condition #161",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #186",
+        "primary_confidence": 0.0446,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Undetermined",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No chronic plaques described; visual confidence is minimal and clinical context missing"
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Absent itch severity, typical flexural distribution, and onset details"
+            },
+            {
+                "condition": "Contact Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No exposure history or acute onset information provided"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The visual model offers low\u2011confidence predictions and the patient history lacks essential details (onset, itch, pain, triggers, distribution). Without this information we cannot reliably confirm a diagnosis, so the visual suggestion is overruled pending further clinical data.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the skin changes first appear?",
+            "Is there any itching? If so, rate the severity on a scale of 0\u201110.",
+            "Is there any pain or burning sensation associated with the lesions?",
+            "Have you noticed any triggers such as new soaps, detergents, chemicals, or medications?",
+            "Are the lesions localized or widespread? Please describe the distribution.",
+            "Any recent changes in environment, occupation, or personal care products?",
+            "Do you have a personal or family history of eczema, psoriasis, or other skin conditions?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Undetermined",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thin layer to affected areas twice daily after cleansing",
+                    "treatment_duration": "2-4 weeks, reassess",
+                    "clinical_mechanism": "Low-potency topical corticosteroid reduces inflammatory cytokine production and vasodilation"
+                },
+                {
+                    "medication_name": "Petrolatum-based emollient (e.g., Aquaphor)",
+                    "application_instructions": "Apply liberally to hands and wrists at least 3 times daily and after each wash",
+                    "treatment_duration": "Continue for at least 4 weeks, then as needed",
+                    "clinical_mechanism": "Restores lipid barrier, reduces transepidermal water loss and protects against irritants"
+                },
+                {
+                    "medication_name": "Oral cetirizine 10\u202fmg once daily",
+                    "application_instructions": "Take with water once daily",
+                    "treatment_duration": "Up to 2 weeks or until pruritus controlled"
+                },
+                {
+                    "medication_name": "Barrier protectant gloves (cotton-lined nitrile)",
+                    "application_instructions": "Wear during exposure to irritants or wet work; replace daily",
+                    "treatment_duration": "During symptomatic periods"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Reduce inflammation, relieve pruritus, restore skin barrier, prevent progression",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thin layer to affected areas twice daily after cleansing",
+                    "treatment_duration": "2-4 weeks, reassess",
+                    "clinical_mechanism": "Low-potency topical corticosteroid reduces inflammatory cytokine production and vasodilation"
+                },
+                {
+                    "medication_name": "Petrolatum-based emollient (e.g., Aquaphor)",
+                    "application_instructions": "Apply liberally to hands and wrists at least 3 times daily and after each wash",
+                    "treatment_duration": "Continue for at least 4 weeks, then as needed",
+                    "clinical_mechanism": "Restores lipid barrier, reduces transepidermal water loss and protects against irritants"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Oral cetirizine 10\u202fmg once daily",
+                    "application_instructions": "Take with water once daily",
+                    "treatment_duration": "Up to 2 weeks or until pruritus controlled"
+                },
+                {
+                    "medication_name": "Barrier protectant gloves (cotton-lined nitrile)",
+                    "application_instructions": "Wear during exposure to irritants or wet work; replace daily",
+                    "treatment_duration": "During symptomatic periods"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Use lukewarm water and a fragrance-free, pH-balanced cleanser; limit washing to 2-3 minutes",
+                "Pat skin dry, do not rub; apply emollient within 3 minutes of drying",
+                "Avoid hot water, harsh soaps, alcohol-based sanitizers; use barrier creams before exposure"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid potential contact allergens (e.g., nickel, fragrances, latex)",
+                "Wear protective gloves when handling chemicals or doing wet work",
+                "Maintain adequate hydration and a balanced diet rich in omega-3 fatty acids",
+                "Limit exposure to extreme temperatures and repetitive friction on hands"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of rash beyond hands/wrists or development of systemic symptoms (fever, malaise)",
+                "Signs of secondary infection: increased pain, purulent discharge, crusting, erythema spreading, or fever",
+                "Failure to improve after 2-3 weeks of appropriate therapy",
+                "Onset of vesicular lesions suggestive of herpes zoster or other viral exanthem"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #186",
+        "Reasoning Agent executed. Confirmed diagnosis: Undetermined",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

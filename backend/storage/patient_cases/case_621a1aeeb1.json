@@ -1,0 +1,159 @@
+{
+    "case_id": "case_621a1aeeb1",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_621a1aeeb1_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 12.42,
+        "erythema_index": 148.82,
+        "melanin_index": -75.34,
+        "margin_irregularity": "Slightly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 104,
+                "disease_name": "Dermatosis Condition #104",
+                "confidence_score": 0.0916,
+                "confidence_pct": "9.16%"
+            },
+            {
+                "class_id": 161,
+                "disease_name": "Dermatosis Condition #161",
+                "confidence_score": 0.0605,
+                "confidence_pct": "6.05%"
+            },
+            {
+                "class_id": 42,
+                "disease_name": "Dermatosis Condition #42",
+                "confidence_score": 0.0407,
+                "confidence_pct": "4.07%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #104",
+        "primary_confidence": 0.0916,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Undetermined",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Common with allergen exposure; requires trigger history to confirm"
+            },
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Possible with chemical/soap exposure; needs exposure details"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Visual prediction low confidence and typical plaque features not described"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The vision model gave a low\u2011confidence prediction (9%) for an undefined dermatosis. Without essential clinical data\u2014onset, itch intensity, pain, exposures, distribution\u2014we cannot rely on the visual output. Additional history is required to differentiate contact dermatitis, irritant dermatitis, and rule out psoriasis or other dermatoses.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the skin lesion first appear?",
+            "Is the lesion itchy? If so, rate the itch on a scale of 0\u201110.",
+            "Is there any pain or burning sensation?",
+            "Have you been exposed to any new soaps, detergents, chemicals, or topical products?",
+            "Is there any history of similar skin reactions in the past?",
+            "Is the lesion localized or spreading, and what body area is affected?",
+            "Do you have any known allergies or a history of atopic dermatitis?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Undetermined",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after gentle cleansing; gently massage until fully absorbed",
+                    "treatment_duration": "2\u202fweeks, then reassess; if improvement, taper to once daily for an additional week",
+                    "clinical_mechanism": "Low\u2011potency topical glucocorticoid that binds intracellular glucocorticoid receptors, reducing cytokine production and inflammatory cell infiltration"
+                },
+                {
+                    "medication_name": "Fragrance\u2011free emollient ointment (e.g., petrolatum\u2011based or ceramide\u2011rich)",
+                    "application_instructions": "Apply liberally to entire hand and wrist surface at least 3 times daily and after each hand\u2011wash; re\u2011apply before bedtime",
+                    "treatment_duration": "Continue for at least 4\u202fweeks and then as needed for maintenance",
+                    "clinical_mechanism": "Restores stratum corneum lipids, reduces transepidermal water loss, and creates a protective barrier against irritants"
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to persistent lesions twice daily; avoid occlusion unless directed",
+                    "treatment_duration": "Up to 4\u202fweeks; discontinue if no response after 2\u202fweeks"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with water; can be taken with or without food",
+                    "treatment_duration": "As needed for pruritus, not exceeding 14\u202fdays without re\u2011evaluation"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation, restore skin barrier function, and prevent recurrence of hand and wrist dermatitis",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after gentle cleansing; gently massage until fully absorbed",
+                    "treatment_duration": "2\u202fweeks, then reassess; if improvement, taper to once daily for an additional week",
+                    "clinical_mechanism": "Low\u2011potency topical glucocorticoid that binds intracellular glucocorticoid receptors, reducing cytokine production and inflammatory cell infiltration"
+                },
+                {
+                    "medication_name": "Fragrance\u2011free emollient ointment (e.g., petrolatum\u2011based or ceramide\u2011rich)",
+                    "application_instructions": "Apply liberally to entire hand and wrist surface at least 3 times daily and after each hand\u2011wash; re\u2011apply before bedtime",
+                    "treatment_duration": "Continue for at least 4\u202fweeks and then as needed for maintenance",
+                    "clinical_mechanism": "Restores stratum corneum lipids, reduces transepidermal water loss, and creates a protective barrier against irritants"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to persistent lesions twice daily; avoid occlusion unless directed",
+                    "treatment_duration": "Up to 4\u202fweeks; discontinue if no response after 2\u202fweeks"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with water; can be taken with or without food",
+                    "treatment_duration": "As needed for pruritus, not exceeding 14\u202fdays without re\u2011evaluation"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse with lukewarm water and a mild, fragrance\u2011free, non\u2011soap cleanser; pat dry gently",
+                "Apply emollient within 3\u202fminutes of drying to lock in moisture",
+                "Use cotton or nitrile gloves for wet work; wear a thin cotton liner under gloves to reduce friction",
+                "Avoid prolonged exposure to hot water, detergents, and alcohol\u2011based sanitizers"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and eliminate potential irritants (e.g., cleaning agents, solvents, latex) by switching to hypoallergenic alternatives",
+                "Limit hand\u2011washing frequency; when necessary, use lukewarm water and barrier creams",
+                "Maintain nail hygiene; keep nails short to reduce mechanical trauma",
+                "Stay hydrated and consume a balanced diet rich in omega\u20113 fatty acids to support skin health"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema beyond hands/wrists or involvement of the forearms",
+                "Development of pustules, crusting, or increasing pain suggestive of secondary bacterial infection",
+                "Systemic signs such as fever >38\u202f\u00b0C, chills, or malaise",
+                "Failure to improve after 2\u202fweeks of appropriate therapy or worsening despite treatment"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #104",
+        "Reasoning Agent executed. Confirmed diagnosis: Undetermined",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

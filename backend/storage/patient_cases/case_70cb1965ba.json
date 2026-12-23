@@ -1,0 +1,159 @@
+{
+    "case_id": "case_70cb1965ba",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_70cb1965ba_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "confidence_score": 0.78,
+        "differential_diagnosis": [
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Burning is present but severe pruritus and delayed onset after exposure favor allergic mechanism."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No personal or family atopy history and acute, localized reaction to a specific chemical trigger."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Absence of chronic course, typical plaque morphology, and family history; visual prediction was low confidence."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient presents with an acute (4\u2011day) eruption following exposure to industrial detergent chemicals, severe itch (8/10), mild burning, and highly irregular erythematous margins over ~38\u202fcm\u00b2. This pattern aligns with allergic contact dermatitis, which characteristically shows intense pruritus, erythema, and irregular borders after sensitization to a chemical allergen. The low\u2011confidence visual prediction is inconsistent with the clinical picture, prompting overrule.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Have you had any prior skin reactions to detergents or similar chemicals?",
+            "Did you use protective gloves or barrier creams during the exposure?",
+            "Is there any swelling, vesiculation, or oozing at the site?",
+            "Have you noticed similar reactions on other body areas after the same exposure?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening) to clean, dry skin; avoid occlusion unless directed",
+                    "treatment_duration": "2 weeks, then taper to once daily for an additional 1\u20112 weeks based on response",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that suppresses inflammatory cytokines, reduces edema, and alleviates pruritus"
+                },
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply to any residual areas once daily after the initial 2\u2011week high\u2011potency phase; continue as needed up to 4 weeks total",
+                    "treatment_duration": "Up to 4 weeks total (including taper)",
+                    "clinical_mechanism": "Medium\u2011potency corticosteroid providing anti\u2011inflammatory and immunosuppressive effects with lower risk of skin atrophy"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch",
+                    "treatment_duration": "Until pruritus is controlled, typically 1\u20112 weeks"
+                },
+                {
+                    "medication_name": "Prednisone 20\u202fmg oral tablet",
+                    "application_instructions": "Take once daily for 5 days, then taper 5\u202fmg every 2 days if severe flare persists after topical therapy",
+                    "treatment_duration": "Short course (\u226410 days) for refractory moderate flares"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation, relieve pruritus, restore skin barrier, and prevent recurrence of allergic contact dermatitis on the hands",
+            "first_line_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening) to clean, dry skin; avoid occlusion unless directed",
+                    "treatment_duration": "2 weeks, then taper to once daily for an additional 1\u20112 weeks based on response",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that suppresses inflammatory cytokines, reduces edema, and alleviates pruritus"
+                },
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply to any residual areas once daily after the initial 2\u2011week high\u2011potency phase; continue as needed up to 4 weeks total",
+                    "treatment_duration": "Up to 4 weeks total (including taper)",
+                    "clinical_mechanism": "Medium\u2011potency corticosteroid providing anti\u2011inflammatory and immunosuppressive effects with lower risk of skin atrophy"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch",
+                    "treatment_duration": "Until pruritus is controlled, typically 1\u20112 weeks"
+                },
+                {
+                    "medication_name": "Prednisone 20\u202fmg oral tablet",
+                    "application_instructions": "Take once daily for 5 days, then taper 5\u202fmg every 2 days if severe flare persists after topical therapy",
+                    "treatment_duration": "Short course (\u226410 days) for refractory moderate flares"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse hands with a mild, fragrance\u2011free synthetic detergent (e.g., Cetaphil Gentle Skin Cleanser) lukewarm water, pat dry",
+                "Apply a fragrance\u2011free, ceramide\u2011rich emollient (e.g., CeraVe Healing Ointment) within 5 minutes of washing, 3\u20114 times daily",
+                "Use a zinc\u2011oxide barrier cream on areas of frequent exposure before work or household tasks",
+                "Avoid hot water baths and prolonged soaking; limit exposure to water <10\u202fminutes per episode",
+                "Wear cotton gloves overnight after applying emollient to enhance barrier repair"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Obtain patch testing to identify specific allergen(s) and document them in the medical record",
+                "Avoid confirmed allergens (e.g., nickel, fragrance, latex) in personal care products and occupational materials",
+                "Use nitrile gloves instead of latex when handling chemicals or cleaning agents; change gloves frequently and keep hands dry",
+                "Limit exposure to irritants such as detergents, solvents, and excessive hand\u2011washing; use protective barrier creams beforehand",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids to support skin health"
+            ],
+            "emergency_escalation_criteria": [
+                "Development of pustules, crusting, or increasing erythema suggestive of secondary bacterial infection",
+                "Rapid spread of dermatitis beyond the hands to forearms, face, or trunk",
+                "Systemic symptoms such as fever, chills, or malaise",
+                "Severe pain unrelieved by topical steroids and antihistamines",
+                "Lack of clinical improvement after 2 weeks of appropriate topical therapy"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Allergic Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

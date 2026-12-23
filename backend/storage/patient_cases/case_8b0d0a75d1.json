@@ -1,0 +1,173 @@
+{
+    "case_id": "case_8b0d0a75d1",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_8b0d0a75d1_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 1072.05,
+        "erythema_index": 138.11,
+        "melanin_index": -69.53,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.118,
+                "confidence_pct": "11.8%"
+            },
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0758,
+                "confidence_pct": "7.58%"
+            },
+            {
+                "class_id": 147,
+                "disease_name": "Dermatosis Condition #147",
+                "confidence_score": 0.0647,
+                "confidence_pct": "6.47%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #186",
+        "primary_confidence": 0.118,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "confidence_score": 0.92,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Onset is very rapid (within hours) and linked to strong irritants; allergic reactions often have a latency of 24\u201148 hrs and may show vesiculation."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No personal or family history of atopy, and distribution is limited to area of detergent contact with irregular margins."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Psoriasis presents with well\u2011demarcated plaques, chronic course, and family history; here the eruption is acute, highly pruritic, and triggered by chemical exposure."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient reports an acute (<4 days) eruption with severe pruritus and burning after direct contact with industrial detergent/solvents. The lesion is extensive (\u224810% BSA), erythematous, and has highly irregular margins\u2014features typical of irritant contact dermatitis. The low\u2011confidence visual prediction (Dermatosis Condition #186) does not match the clinical picture, so it is overruled in favor of a diagnosis based on exposure history and symptomatology.",
+        "severity_stage": "Severe",
+        "clarification_questions": [
+            "Did you use any protective gloves or barrier creams during the exposure?",
+            "Have you had similar skin reactions to cleaning agents in the past?",
+            "Are there any new personal care or household products introduced recently?",
+            "Do you have any history of atopic conditions (eczema, asthma, allergic rhinitis)?",
+            "Is there any spreading of the rash beyond the area of direct contact?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) for 2 weeks, then taper to once daily for an additional 1\u20112 weeks",
+                    "treatment_duration": "3\u20114 weeks total",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that suppresses cytokine\u2011mediated inflammation and reduces erythema, edema, and pruritus"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier ointment",
+                    "application_instructions": "Apply over the treated area after each steroid application and after hand washing, at least 3\u20114 times daily",
+                    "treatment_duration": "Throughout steroid course and continued for 2\u20114 weeks thereafter",
+                    "clinical_mechanism": "Physical barrier that protects damaged epidermis from irritants and moisture loss"
+                },
+                {
+                    "medication_name": "Petrolatum\u2011based emollient cream",
+                    "application_instructions": "Apply liberally after each wash and at bedtime to maintain hydration; reapply as needed",
+                    "treatment_duration": "Daily for at least 4\u20116 weeks, then as needed for maintenance",
+                    "clinical_mechanism": "Occlusive moisturizer that restores lipid barrier and reduces transepidermal water loss"
+                },
+                {
+                    "medication_name": "Paracetamol 500\u20111000\u202fmg oral",
+                    "application_instructions": "Take every 6\u20118\u202fhours as needed for pain, not to exceed 4\u202fg per 24\u202fh",
+                    "treatment_duration": "Until pain resolves, typically \u22647\u202fdays"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral",
+                    "application_instructions": "Take once daily in the evening for pruritus",
+                    "treatment_duration": "Up to 2\u202fweeks or until itching subsides"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation, restore skin barrier, and prevent secondary infection of severe irritant contact dermatitis on hands and wrists",
+            "first_line_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) for 2 weeks, then taper to once daily for an additional 1\u20112 weeks",
+                    "treatment_duration": "3\u20114 weeks total",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that suppresses cytokine\u2011mediated inflammation and reduces erythema, edema, and pruritus"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier ointment",
+                    "application_instructions": "Apply over the treated area after each steroid application and after hand washing, at least 3\u20114 times daily",
+                    "treatment_duration": "Throughout steroid course and continued for 2\u20114 weeks thereafter",
+                    "clinical_mechanism": "Physical barrier that protects damaged epidermis from irritants and moisture loss"
+                },
+                {
+                    "medication_name": "Petrolatum\u2011based emollient cream",
+                    "application_instructions": "Apply liberally after each wash and at bedtime to maintain hydration; reapply as needed",
+                    "treatment_duration": "Daily for at least 4\u20116 weeks, then as needed for maintenance",
+                    "clinical_mechanism": "Occlusive moisturizer that restores lipid barrier and reduces transepidermal water loss"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Paracetamol 500\u20111000\u202fmg oral",
+                    "application_instructions": "Take every 6\u20118\u202fhours as needed for pain, not to exceed 4\u202fg per 24\u202fh",
+                    "treatment_duration": "Until pain resolves, typically \u22647\u202fdays"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral",
+                    "application_instructions": "Take once daily in the evening for pruritus",
+                    "treatment_duration": "Up to 2\u202fweeks or until itching subsides"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Use fragrance\u2011free, soap\u2011free cleansers (e.g., synthetic detergent cleansers) and lukewarm water",
+                "Pat skin dry; do not rub",
+                "Apply barrier ointment immediately after cleansing while skin is still slightly damp",
+                "Wear cotton\u2011lined, non\u2011latex protective gloves for any wet work or exposure to irritants; change gloves frequently and keep hands dry",
+                "Avoid prolonged exposure to water; use hand\u2011drying devices when possible"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and eliminate specific irritants (e.g., detergents, solvents, gloves with latex or rubber accelerators)",
+                "Implement a schedule of regular moisturization (minimum 3 times daily)",
+                "Limit hand\u2011washing frequency; use alcohol\u2011based hand rubs only when skin is intact and moisturized afterward",
+                "Avoid hot water and abrasive scrubbing",
+                "Educate patient on proper glove selection (nitrile or vinyl) and use of cotton liners"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid spread of erythema, swelling, or pain beyond the original area",
+                "Development of purulent drainage, crusting, or foul odor suggesting secondary bacterial infection",
+                "Systemic signs: fever >38\u202f\u00b0C, chills, malaise",
+                "Patient has underlying diabetes, immunosuppression, or poor wound healing",
+                "Failure of lesions to improve after 7\u201110\u202fdays of appropriate therapy",
+                "Signs of cellulitis (tight, warm, tender skin) requiring oral or intravenous antibiotics and possible hospital admission"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #186",
+        "Reasoning Agent executed. Confirmed diagnosis: Irritant Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

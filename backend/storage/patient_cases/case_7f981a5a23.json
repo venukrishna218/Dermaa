@@ -1,0 +1,164 @@
+{
+    "case_id": "case_7f981a5a23",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_7f981a5a23_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 59.49,
+        "erythema_index": 144.66,
+        "melanin_index": -83.42,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0738,
+                "confidence_pct": "7.38%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0527,
+                "confidence_pct": "5.27%"
+            },
+            {
+                "class_id": 147,
+                "disease_name": "Dermatosis Condition #147",
+                "confidence_score": 0.0318,
+                "confidence_pct": "3.18%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0738,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Undetermined",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "No known trigger but common with irregular margins"
+            },
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Irregular margins and unknown exposure"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Typically well\u2011demarcated plaques, not highly irregular"
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Usually chronic with known itch severity"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "Visual prediction confidence is low (7.38%) and lacks supporting clinical data. Irregular margins and elevated erythema index point toward a dermatitis process, but without history of onset, itch intensity, or exposures, a definitive diagnosis cannot be made.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the rash first appear?",
+            "What is the current level of itch (scale 0\u201110)?",
+            "Any recent exposure to chemicals, detergents, new soaps, or plants?",
+            "Is the rash localized or spreading, and which body areas are involved?",
+            "Any previous similar episodes or known skin conditions?",
+            "Have you used any topical or systemic medications recently?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Undetermined",
+        "anatomical_site": "Dorsal Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after gentle cleansing; do not occlude unless directed.",
+                    "treatment_duration": "2\u202fweeks, then reassess; if resolved, taper to every other day for an additional week.",
+                    "clinical_mechanism": "Low\u2011potency topical corticosteroid that suppresses pro\u2011inflammatory cytokines (IL\u20111, TNF\u2011\u03b1) and reduces vasodilation, thereby decreasing erythema and itch."
+                },
+                {
+                    "medication_name": "Emollient ointment (e.g., petrolatum\u2011based or ceramide\u2011rich moisturizer)",
+                    "application_instructions": "Apply liberally to the entire dorsal hands and wrists immediately after bathing and at least 2\u202ftimes daily thereafter.",
+                    "treatment_duration": "Continue for at least 4\u202fweeks; maintain long\u2011term for barrier support.",
+                    "clinical_mechanism": "Restores stratum corneum lipids, reduces transepidermal water loss, and creates a protective film that limits irritant penetration."
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch.",
+                    "treatment_duration": "Up to 7\u202fdays or until pruritus is controlled; discontinue if no benefit."
+                },
+                {
+                    "medication_name": "Tacrolimus 0.1% ointment",
+                    "application_instructions": "Apply a thin layer to affected sites once daily if steroid use is contraindicated or if there is a steroid\u2011sparing need.",
+                    "treatment_duration": "2\u202fweeks, then reassess; may be continued for up to 8\u202fweeks under supervision."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Alleviate pruritus, reduce inflammation, restore skin barrier function, and prevent progression or secondary infection of the mild dorsal hand and wrist dermatitis.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after gentle cleansing; do not occlude unless directed.",
+                    "treatment_duration": "2\u202fweeks, then reassess; if resolved, taper to every other day for an additional week.",
+                    "clinical_mechanism": "Low\u2011potency topical corticosteroid that suppresses pro\u2011inflammatory cytokines (IL\u20111, TNF\u2011\u03b1) and reduces vasodilation, thereby decreasing erythema and itch."
+                },
+                {
+                    "medication_name": "Emollient ointment (e.g., petrolatum\u2011based or ceramide\u2011rich moisturizer)",
+                    "application_instructions": "Apply liberally to the entire dorsal hands and wrists immediately after bathing and at least 2\u202ftimes daily thereafter.",
+                    "treatment_duration": "Continue for at least 4\u202fweeks; maintain long\u2011term for barrier support.",
+                    "clinical_mechanism": "Restores stratum corneum lipids, reduces transepidermal water loss, and creates a protective film that limits irritant penetration."
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch.",
+                    "treatment_duration": "Up to 7\u202fdays or until pruritus is controlled; discontinue if no benefit."
+                },
+                {
+                    "medication_name": "Tacrolimus 0.1% ointment",
+                    "application_instructions": "Apply a thin layer to affected sites once daily if steroid use is contraindicated or if there is a steroid\u2011sparing need.",
+                    "treatment_duration": "2\u202fweeks, then reassess; may be continued for up to 8\u202fweeks under supervision."
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Use a fragrance\u2011free, pH\u2011balanced (5.5) cleanser; limit showers to \u226410\u202fminutes with lukewarm water.",
+                "Pat skin dry; apply emollient within 3\u202fminutes of drying to lock in moisture.",
+                "Wear cotton gloves when performing household chores or exposure to mild irritants; use nitrile gloves for chemicals.",
+                "Avoid excessive hand washing; if needed, use alcohol\u2011free hand sanitizer."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid potential contact allergens (e.g., nickel, fragrances, latex).",
+                "Limit exposure to known irritants such as detergents, solvents, and prolonged wet work.",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids to support skin health.",
+                "Apply broad\u2011spectrum sunscreen (SPF\u202f30+) on exposed dorsal hands when outdoors."
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema or development of vesicles/pustules suggesting secondary infection.",
+                "Increasing pain, warmth, or purulent discharge from lesions.",
+                "Systemic symptoms: fever >38\u202f\u00b0C, malaise, or lymphadenopathy.",
+                "Ophthalmic involvement (e.g., periorbital rash, eye pain, visual changes) requiring urgent ophthalmology referral.",
+                "Lack of improvement after 2\u202fweeks of appropriate therapy or worsening despite adherence."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Undetermined",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

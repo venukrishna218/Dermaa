@@ -1,0 +1,158 @@
+{
+    "case_id": "case_f0006a19c1",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_f0006a19c1_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Pending Evaluation",
+        "confidence_score": 0.05,
+        "differential_diagnosis": [
+            {
+                "condition": "Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "No exposure history provided"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Visual prediction low confidence and lacks typical plaques"
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Patient age and history unknown"
+            },
+            {
+                "condition": "Tinea corporis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No description of scaling or border characteristics"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "Visual model confidence is very low (4.8%) and clinical details are missing; cannot rely on image alone. Need comprehensive history to narrow diagnosis.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the rash first appear?",
+            "Is the rash itchy, painful, or both? If itchy, rate severity on 0-10 scale.",
+            "Any recent exposure to chemicals, detergents, new soaps, or plants?",
+            "Is there any known contact with allergens or irritants?",
+            "Is the rash localized or widespread? Provide body sites involved.",
+            "Any prior similar episodes?",
+            "Any systemic symptoms such as fever or malaise?",
+            "Current medications or recent changes?",
+            "Family history of skin diseases?",
+            "Any previous treatments tried and response?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Pending Evaluation",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to all affected areas of the hands and wrists twice daily (morning and evening) after cleansing",
+                    "treatment_duration": "2\u20114 weeks, then reassess for tapering or continuation",
+                    "clinical_mechanism": "Low\u2011potency topical glucocorticoid that binds intracellular receptors to inhibit pro\u2011inflammatory cytokine transcription and reduce edema and itching"
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to affected sites once daily in the evening if steroid response is inadequate or for steroid\u2011sparing",
+                    "treatment_duration": "4\u20116 weeks, then reassess; can be continued for maintenance as needed",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and cytokine release without causing skin atrophy"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg tablet",
+                    "application_instructions": "Take orally once daily with or without food to control nocturnal itching",
+                    "treatment_duration": "Until pruritus is controlled, typically 2\u20113 weeks"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Reduce inflammation, relieve pruritus, restore skin barrier function, and prevent disease progression",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to all affected areas of the hands and wrists twice daily (morning and evening) after cleansing",
+                    "treatment_duration": "2\u20114 weeks, then reassess for tapering or continuation",
+                    "clinical_mechanism": "Low\u2011potency topical glucocorticoid that binds intracellular receptors to inhibit pro\u2011inflammatory cytokine transcription and reduce edema and itching"
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to affected sites once daily in the evening if steroid response is inadequate or for steroid\u2011sparing",
+                    "treatment_duration": "4\u20116 weeks, then reassess; can be continued for maintenance as needed",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and cytokine release without causing skin atrophy"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg tablet",
+                    "application_instructions": "Take orally once daily with or without food to control nocturnal itching",
+                    "treatment_duration": "Until pruritus is controlled, typically 2\u20113 weeks"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Apply a fragrance\u2011free emollient (e.g., petrolatum or ceramide\u2011rich moisturizer) immediately after hand washing and at least two additional times daily",
+                "Use a mild, soap\u2011free, pH\u2011balanced cleanser for hand hygiene",
+                "Wear cotton\u2011lined gloves during wet work or when exposure to irritants is anticipated",
+                "Avoid prolonged exposure to hot water; use lukewarm water and limit bathing time to <10\u202fminutes"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid known contact irritants/allergens (e.g., detergents, solvents, latex)",
+                "Use hypoallergenic, preservative\u2011free hand creams",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids",
+                "Practice stress\u2011reduction techniques (e.g., mindfulness, regular exercise) to minimize flare\u2011inducing neuro\u2011immune activation"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid extension of rash beyond hands/wrists or development of new lesions",
+                "Signs of secondary infection: increasing erythema, warmth, swelling, pain, or purulent discharge",
+                "Intensifying pain, burning, or neuropathic symptoms suggestive of neural involvement",
+                "No clinical improvement after 2\u202fweeks of appropriate therapy",
+                "Systemic symptoms such as fever, malaise, or lymphadenopathy"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Pending Evaluation",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

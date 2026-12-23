@@ -1,0 +1,170 @@
+{
+    "case_id": "case_476b65ec3a",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_476b65ec3a_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 12.42,
+        "erythema_index": 148.82,
+        "melanin_index": -75.34,
+        "margin_irregularity": "Slightly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 104,
+                "disease_name": "Dermatosis Condition #104",
+                "confidence_score": 0.0916,
+                "confidence_pct": "9.16%"
+            },
+            {
+                "class_id": 161,
+                "disease_name": "Dermatosis Condition #161",
+                "confidence_score": 0.0605,
+                "confidence_pct": "6.05%"
+            },
+            {
+                "class_id": 42,
+                "disease_name": "Dermatosis Condition #42",
+                "confidence_score": 0.0407,
+                "confidence_pct": "4.07%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #104",
+        "primary_confidence": 0.0916,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "confidence_score": 0.86,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "High",
+                "ruling_out_rationale": "Similar presentation but would require sensitization; acute onset within 4 days after first exposure favors irritant etiology."
+            },
+            {
+                "condition": "Acute Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Psoriasis typically has slower onset, well\u2011demarcated plaques, family history, and lower pruritus intensity."
+            },
+            {
+                "condition": "Atopic Dermatitis Flare",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Can present with intense itch, but chronic history and typical flexural distribution are absent."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient reports an acute (<5\u202fdays) eruption with severe itching and burning after direct contact with industrial detergent/solvents. The lesion is erythematous, slightly irregular, and limited to a small surface area (\u224812\u202fcm\u00b2). This pattern aligns with irritant contact dermatitis, which manifests rapidly after exposure to a chemical irritant, produces intense pruritus/burning, and lacks a chronic or familial component. Visual AI prediction had low confidence (9%) and suggested an unrelated dermatosis, thus it is overruled.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Did you use any protective gloves or barrier creams during the exposure?",
+            "Have you experienced a similar reaction to detergents or solvents in the past?",
+            "Is there any swelling, vesiculation, or oozing from the affected area?",
+            "Are other body sites involved or is the rash confined to the contact area?",
+            "Do you have any systemic symptoms such as fever or malaise?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after cleansing; gently massage until absorbed",
+                    "treatment_duration": "7\u201114 days, then reassess",
+                    "clinical_mechanism": "Potent topical glucocorticoid that suppresses cytokine-mediated inflammation and reduces erythema and edema"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier cream",
+                    "application_instructions": "Apply liberally to clean, dry skin after each hand\u2011washing episode and before exposure to irritants; reapply every 2\u20113 hours during exposure",
+                    "treatment_duration": "Throughout the acute phase and continued as maintenance",
+                    "clinical_mechanism": "Physical barrier that protects epidermis from irritants and moisture loss, promoting barrier repair"
+                },
+                {
+                    "medication_name": "Fragrance\u2011free emollient (e.g., petrolatum\u2011based ointment)",
+                    "application_instructions": "Apply liberally to entire hands and wrists at least 3 times daily, especially after washing",
+                    "treatment_duration": "Minimum 4 weeks, then as needed for maintenance"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with water to control pruritus",
+                    "treatment_duration": "Up to 7\u201110 days or until itch resolves"
+                },
+                {
+                    "medication_name": "Paracetamol 500\u202fmg oral tablet",
+                    "application_instructions": "Take every 6\u20118\u202fhours as needed for pain, not exceeding 3\u202fg per day",
+                    "treatment_duration": "As needed, max 5 days"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation, restore skin barrier function, and prevent secondary infection of the hands and wrists",
+            "first_line_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after cleansing; gently massage until absorbed",
+                    "treatment_duration": "7\u201114 days, then reassess",
+                    "clinical_mechanism": "Potent topical glucocorticoid that suppresses cytokine-mediated inflammation and reduces erythema and edema"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier cream",
+                    "application_instructions": "Apply liberally to clean, dry skin after each hand\u2011washing episode and before exposure to irritants; reapply every 2\u20113 hours during exposure",
+                    "treatment_duration": "Throughout the acute phase and continued as maintenance",
+                    "clinical_mechanism": "Physical barrier that protects epidermis from irritants and moisture loss, promoting barrier repair"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Fragrance\u2011free emollient (e.g., petrolatum\u2011based ointment)",
+                    "application_instructions": "Apply liberally to entire hands and wrists at least 3 times daily, especially after washing",
+                    "treatment_duration": "Minimum 4 weeks, then as needed for maintenance"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with water to control pruritus",
+                    "treatment_duration": "Up to 7\u201110 days or until itch resolves"
+                },
+                {
+                    "medication_name": "Paracetamol 500\u202fmg oral tablet",
+                    "application_instructions": "Take every 6\u20118\u202fhours as needed for pain, not exceeding 3\u202fg per day",
+                    "treatment_duration": "As needed, max 5 days"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse with lukewarm water and a mild, fragrance\u2011free soap; pat dry gently",
+                "Apply barrier cream before any wet work or glove use",
+                "Re\u2011apply barrier cream after each hand\u2011wash or whenever skin feels tight",
+                "Use cotton glove liners under protective gloves to reduce friction",
+                "Limit exposure to water; use a timer for tasks requiring prolonged immersion"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid specific irritants (e.g., detergents, solvents, latex) by reviewing occupational and home exposures",
+                "Wear nitrile or vinyl gloves (non\u2011latex) when handling chemicals; change gloves frequently if they become damp",
+                "Avoid hot water; use lukewarm water for hand washing",
+                "Keep nails trimmed short to reduce mechanical trauma",
+                "Use hypoallergenic skin\u2011care products; avoid fragrances and alcohol\u2011based hand sanitizers"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema, increasing pain, warmth, or swelling suggestive of cellulitis",
+                "Development of purulent discharge, crusting, or foul odor indicating secondary bacterial infection",
+                "Fever \u226538\u202f\u00b0C, chills, or systemic malaise",
+                "No clinical improvement after 7 days of appropriate topical therapy",
+                "Patient is diabetic, immunocompromised, or develops signs of systemic infection requiring urgent medical review"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #104",
+        "Reasoning Agent executed. Confirmed diagnosis: Irritant Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

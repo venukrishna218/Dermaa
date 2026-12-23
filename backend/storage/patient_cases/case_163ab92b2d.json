@@ -1,0 +1,172 @@
+{
+    "case_id": "case_163ab92b2d",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_163ab92b2d_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 12.42,
+        "erythema_index": 148.82,
+        "melanin_index": -75.34,
+        "margin_irregularity": "Slightly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 104,
+                "disease_name": "Dermatosis Condition #104",
+                "confidence_score": 0.0916,
+                "confidence_pct": "9.16%"
+            },
+            {
+                "class_id": 161,
+                "disease_name": "Dermatosis Condition #161",
+                "confidence_score": 0.0605,
+                "confidence_pct": "6.05%"
+            },
+            {
+                "class_id": 42,
+                "disease_name": "Dermatosis Condition #42",
+                "confidence_score": 0.0407,
+                "confidence_pct": "4.07%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #104",
+        "primary_confidence": 0.0916,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Pending Evaluation",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "No exposure history provided"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Visual prediction low confidence and lack of chronic plaques"
+            },
+            {
+                "condition": "Atopic Dermatitis (Eczema)",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Insufficient history of chronicity and family history"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "Visual prediction confidence is very low (9%) and clinical details are missing; cannot confirm a diagnosis without patient-reported symptoms, onset, triggers, and distribution.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the skin lesion first appear?",
+            "Is the lesion itchy? If so, rate the itch severity on a scale of 0-10.",
+            "Is there any pain or burning sensation associated with the lesion?",
+            "Have you been exposed to any new soaps, detergents, chemicals, or topical products?",
+            "Is there a history of similar skin issues in the past or in family members?",
+            "What is the distribution of the rash (localized or widespread)?",
+            "Have you tried any treatments or medications, and what was the response?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Pending Evaluation",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Valacyclovir",
+                    "application_instructions": "Oral 1\u202fg three times daily with food, start within 72\u202fh of rash onset",
+                    "treatment_duration": "7\u202fdays",
+                    "clinical_mechanism": "Prodrug converted to acyclovir; inhibits viral DNA polymerase, halting VZV replication"
+                },
+                {
+                    "medication_name": "Topical lidocaine 5% patch",
+                    "application_instructions": "Apply to affected area for up to 12\u202fh per day, remove before sleeping",
+                    "treatment_duration": "Up to 7\u202fdays or until pain subsides",
+                    "clinical_mechanism": "Provides localized sodium\u2011channel blockade, reducing peripheral nociceptor firing"
+                },
+                {
+                    "medication_name": "Paracetamol",
+                    "application_instructions": "1\u202fg orally every 4\u20116\u202fh as needed for pain/fever, max 4\u202fg/24\u202fh",
+                    "treatment_duration": "Until pain controlled, typically \u22647\u202fdays"
+                },
+                {
+                    "medication_name": "Amitriptyline",
+                    "application_instructions": "Start 10\u202fmg orally at night; increase by 10\u202fmg every 3\u202fdays to target 25\u201175\u202fmg/night as tolerated",
+                    "treatment_duration": "Begin at rash onset and continue for 4\u20116\u202fweeks to prevent post\u2011herpetic neuralgia"
+                },
+                {
+                    "medication_name": "Gabapentin",
+                    "application_instructions": "Start 300\u202fmg orally at night; titrate up to 900\u202fmg three times daily as needed for neuropathic pain",
+                    "treatment_duration": "4\u20118\u202fweeks depending on pain trajectory"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Accelerate lesion healing, reduce viral replication, control pain, prevent post\u2011herpetic neuralgia, and avoid complications",
+            "first_line_medications": [
+                {
+                    "medication_name": "Valacyclovir",
+                    "application_instructions": "Oral 1\u202fg three times daily with food, start within 72\u202fh of rash onset",
+                    "treatment_duration": "7\u202fdays",
+                    "clinical_mechanism": "Prodrug converted to acyclovir; inhibits viral DNA polymerase, halting VZV replication"
+                },
+                {
+                    "medication_name": "Topical lidocaine 5% patch",
+                    "application_instructions": "Apply to affected area for up to 12\u202fh per day, remove before sleeping",
+                    "treatment_duration": "Up to 7\u202fdays or until pain subsides",
+                    "clinical_mechanism": "Provides localized sodium\u2011channel blockade, reducing peripheral nociceptor firing"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Paracetamol",
+                    "application_instructions": "1\u202fg orally every 4\u20116\u202fh as needed for pain/fever, max 4\u202fg/24\u202fh",
+                    "treatment_duration": "Until pain controlled, typically \u22647\u202fdays"
+                },
+                {
+                    "medication_name": "Amitriptyline",
+                    "application_instructions": "Start 10\u202fmg orally at night; increase by 10\u202fmg every 3\u202fdays to target 25\u201175\u202fmg/night as tolerated",
+                    "treatment_duration": "Begin at rash onset and continue for 4\u20116\u202fweeks to prevent post\u2011herpetic neuralgia"
+                },
+                {
+                    "medication_name": "Gabapentin",
+                    "application_instructions": "Start 300\u202fmg orally at night; titrate up to 900\u202fmg three times daily as needed for neuropathic pain",
+                    "treatment_duration": "4\u20118\u202fweeks depending on pain trajectory"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Clean affected hands and wrists gently with lukewarm water and a fragrance\u2011free mild cleanser twice daily",
+                "Pat dry; do not rub to avoid skin trauma",
+                "Apply a fragrance\u2011free, petrolatum\u2011based emollient immediately after cleansing and after each antiviral dose",
+                "Avoid occlusive dressings unless there is extensive vesiculation; if used, change dressings daily under aseptic technique"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Keep nails trimmed to reduce risk of secondary bacterial infection from scratching",
+                "Avoid tight gloves or abrasive activities that may irritate lesions",
+                "Maintain adequate hydration and balanced nutrition to support immune function",
+                "Limit alcohol and caffeine intake that may exacerbate neuropathic pain",
+                "Practice stress\u2011reduction techniques (e.g., mindfulness, gentle yoga) as stress can worsen pain perception"
+            ],
+            "emergency_escalation_criteria": [
+                "Development of ocular involvement (e.g., peri\u2011orbital rash, visual changes) \u2013 immediate ophthalmology referral",
+                "Rapid spread of lesions beyond the initial dermatome or appearance of disseminated vesicles",
+                "Severe, unrelenting pain unresponsive to analgesics or neuropathic agents",
+                "Signs of secondary bacterial infection: increasing erythema, warmth, purulent discharge, fever >38.5\u202f\u00b0C",
+                "Immunocompromised status identified after initial assessment",
+                "Neurological deficits such as motor weakness or sensory loss in the affected limb"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #104",
+        "Reasoning Agent executed. Confirmed diagnosis: Pending Evaluation",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

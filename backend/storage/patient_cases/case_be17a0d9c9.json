@@ -1,0 +1,192 @@
+{
+    "case_id": "case_be17a0d9c9",
+    "status": "Longitudinal Review Complete",
+    "image_path": "storage\\uploads\\case_be17a0d9c9_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "confidence_score": 0.88,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Exposure to a strong detergent is more typical of an irritant reaction; allergic sensitization usually requires prior exposure and may present with a delayed onset."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Patient lacks personal/family atopy history and the rash is acute, localized, and triggered by a chemical irritant."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Psoriasis presents with well\u2011demarcated plaques, often chronic, and is not precipitated by detergent exposure; itch is usually mild."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient has an acute (<1 week) eruption with severe pruritus and mild burning after direct contact with a concentrated industrial detergent. The lesion is irregular, erythematous, and limited to ~38\u202fcm\u00b2. These features align with irritant contact dermatitis, a non\u2011immune mediated reaction to chemical irritants, and contradict the low\u2011confidence visual prediction of an undefined dermatosis. Guideline\u2011based management focuses on removal of the irritant, barrier repair, and topical anti\u2011inflammatory therapy.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Did the patient use any protective equipment (gloves, barrier creams) at the time of exposure?",
+            "Has the patient experienced a similar reaction to detergents or other chemicals in the past?",
+            "Is there any spreading of the rash beyond the initial contact area?",
+            "Are there any systemic symptoms such as fever, malaise, or lymphadenopathy?",
+            "Does the patient have a personal or family history of atopic dermatitis, asthma, or allergic rhinitis?",
+            "Has the patient applied any topical agents (e.g., steroids, moisturizers) since the onset?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Irritant Contact Dermatitis",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Betamethasone dipropionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening) after cleansing and drying the skin",
+                    "treatment_duration": "2\u202fweeks, then reassess; taper if needed",
+                    "clinical_mechanism": "Potent topical glucocorticoid that reduces cytokine-mediated inflammation, edema, and pruritus via glucocorticoid receptor\u2011mediated gene transcription"
+                },
+                {
+                    "medication_name": "Petrolatum (white petroleum jelly) or 20% zinc oxide ointment",
+                    "application_instructions": "Apply liberally to entire hand surface after each wash and before exposure to irritants; reapply at least every 4\u202fhours during work",
+                    "treatment_duration": "Continue for at least 4\u202fweeks and as needed for maintenance",
+                    "clinical_mechanism": "Occlusive barrier that prevents transepidermal water loss and limits penetration of irritants"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus",
+                    "treatment_duration": "Up to 2\u202fweeks or until itching resolves"
+                },
+                {
+                    "medication_name": "Acetaminophen 500\u202fmg oral tablet",
+                    "application_instructions": "Take every 6\u202fhours as needed for pain, not to exceed 3\u202fg per day",
+                    "treatment_duration": "As needed, max 5\u202fdays"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation, restore skin barrier, and prevent recurrence of irritant contact dermatitis on the hands",
+            "first_line_medications": [
+                {
+                    "medication_name": "Betamethasone dipropionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening) after cleansing and drying the skin",
+                    "treatment_duration": "2\u202fweeks, then reassess; taper if needed",
+                    "clinical_mechanism": "Potent topical glucocorticoid that reduces cytokine-mediated inflammation, edema, and pruritus via glucocorticoid receptor\u2011mediated gene transcription"
+                },
+                {
+                    "medication_name": "Petrolatum (white petroleum jelly) or 20% zinc oxide ointment",
+                    "application_instructions": "Apply liberally to entire hand surface after each wash and before exposure to irritants; reapply at least every 4\u202fhours during work",
+                    "treatment_duration": "Continue for at least 4\u202fweeks and as needed for maintenance",
+                    "clinical_mechanism": "Occlusive barrier that prevents transepidermal water loss and limits penetration of irritants"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus",
+                    "treatment_duration": "Up to 2\u202fweeks or until itching resolves"
+                },
+                {
+                    "medication_name": "Acetaminophen 500\u202fmg oral tablet",
+                    "application_instructions": "Take every 6\u202fhours as needed for pain, not to exceed 3\u202fg per day",
+                    "treatment_duration": "As needed, max 5\u202fdays"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse hands with lukewarm water and a mild, fragrance\u2011free synthetic detergent; avoid hot water and vigorous scrubbing",
+                "Pat skin dry gently; do not rub",
+                "Immediately apply a fragrance\u2011free emollient (petrolatum or ceramide\u2011containing cream) to lock in moisture",
+                "Before any potential irritant exposure, apply a thick layer of barrier cream (zinc oxide or dimethicone) and allow it to dry",
+                "Wear cotton-lined gloves under protective waterproof gloves when handling chemicals, detergents, or prolonged wet work"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify specific occupational or domestic irritants (e.g., soaps, solvents, cleaning agents) and substitute with hypoallergenic alternatives",
+                "Limit hand washing to essential occasions; use lukewarm water and mild cleansers",
+                "Avoid wearing tight or synthetic gloves that trap moisture; change gloves frequently and keep hands dry",
+                "Keep nails trimmed short to reduce mechanical trauma and secondary infection risk",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids to support skin health"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema beyond the hands or development of cellulitis\u2011like warmth, swelling, or pain",
+                "Presence of purulent drainage, vesicles, or bullae suggesting secondary infection",
+                "Systemic signs such as fever >38\u00b0C, chills, or malaise",
+                "No clinical improvement after 14\u202fdays of appropriate topical therapy",
+                "Patient has underlying immunosuppression (e.g., diabetes, HIV) or develops new risk factors"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Irritant Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Undetermined Dermatosis",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Follow-up Agent executed. Trajectory: STATIC_RECALCITRANT"
+    ],
+    "followup_assessment": {
+        "agent_name": "Follow-up Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Undetermined Dermatosis",
+        "quantitative_deltas": {
+            "days_elapsed": 7,
+            "baseline_area_cm2": 38.55,
+            "followup_area_cm2": 38.55,
+            "area_reduction_pct": 0.0,
+            "baseline_erythema": 142.34,
+            "followup_erythema": 142.34,
+            "erythema_reduction_pct": 0.0,
+            "healing_rate_cm2_day": 0.0,
+            "trajectory": "STATIC_RECALCITRANT",
+            "quantitative_summary": "Minimal clinical change. Condition is refractory to initial first-line protocol."
+        },
+        "adaptive_plan": {
+            "clinical_assessment": "Stable lesion size with marked symptomatic improvement; no adverse effects.",
+            "protocol_action": "MAINTAIN",
+            "adjusted_regimen": [
+                "Hydrocortisone 1% cream BID"
+            ],
+            "next_followup_interval": "7 days",
+            "escalate_to_physician": false,
+            "physician_escalation_reason": null
+        }
+    }
+}

@@ -1,0 +1,200 @@
+{
+    "case_id": "case_47a4534573",
+    "status": "Longitudinal Review Complete",
+    "image_path": "storage\\uploads\\case_47a4534573_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "confidence_score": 0.86,
+        "differential_diagnosis": [
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Similar presentation but irritant reactions usually occur sooner after exposure and are less pruritic than allergic reactions."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Psoriasis typically has chronic course, well\u2011demarcated plaques, and family history; acute onset with severe itch is atypical."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Atopic dermatitis often has a personal or family atopic history and chronic relapsing pattern, which are absent here."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient presents with an acute (4\u2011day) eruption, severe pruritus (8/10), mild burning, and a highly irregular erythematous margin after exposure to industrial detergent chemicals. The timing (5 days post\u2011exposure) aligns with a delayed\u2011type hypersensitivity reaction characteristic of allergic contact dermatitis. The low\u2011confidence visual prediction (Dermatosis Condition #95) does not match the clinical picture, so it is overruled.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Did you use any protective gloves or barrier creams during the detergent exposure?",
+            "Have you had similar skin reactions to chemicals or detergents in the past?",
+            "Is there any swelling, vesicle formation, or oozing from the lesions?",
+            "Do you have any systemic symptoms such as fever or malaise?",
+            "Are you currently using any other topical or systemic medications?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening). Do not cover with occlusive dressings unless directed for wet\u2011wrap therapy.",
+                    "treatment_duration": "2 weeks, then taper to every other day for 1 week before discontinuation.",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that binds glucocorticoid receptors, suppressing cytokine production and inflammatory cell migration."
+                },
+                {
+                    "medication_name": "Wet\u2011wrap therapy with diluted clobetasol",
+                    "application_instructions": "After applying clobetasol ointment, cover the area with a damp gauze layer followed by a dry cotton layer for 30\u201160 minutes, twice daily for up to 5 days.",
+                    "treatment_duration": "5 days, then resume standard topical regimen.",
+                    "clinical_mechanism": "Enhances corticosteroid penetration and hydrates skin, accelerating anti\u2011inflammatory effect."
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "As needed, up to 4 weeks; reassess efficacy after 2 weeks."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to any residual dermatitis once daily in the evening, especially on areas where steroid use is limited.",
+                    "treatment_duration": "4\u20116 weeks as a steroid\u2011sparing maintenance option."
+                },
+                {
+                    "medication_name": "Prednisone oral tablets",
+                    "application_instructions": "If extensive erythema or severe flare, give 0.5\u202fmg/kg/day for 5 days, then taper over 3 days.",
+                    "treatment_duration": "Short course (\u22647\u202fdays) for acute severe exacerbation only."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Rapid reduction of inflammation and pruritus, restoration of skin barrier, and prevention of recurrence of allergic contact dermatitis on the hands.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening). Do not cover with occlusive dressings unless directed for wet\u2011wrap therapy.",
+                    "treatment_duration": "2 weeks, then taper to every other day for 1 week before discontinuation.",
+                    "clinical_mechanism": "High\u2011potency topical corticosteroid that binds glucocorticoid receptors, suppressing cytokine production and inflammatory cell migration."
+                },
+                {
+                    "medication_name": "Wet\u2011wrap therapy with diluted clobetasol",
+                    "application_instructions": "After applying clobetasol ointment, cover the area with a damp gauze layer followed by a dry cotton layer for 30\u201160 minutes, twice daily for up to 5 days.",
+                    "treatment_duration": "5 days, then resume standard topical regimen.",
+                    "clinical_mechanism": "Enhances corticosteroid penetration and hydrates skin, accelerating anti\u2011inflammatory effect."
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "As needed, up to 4 weeks; reassess efficacy after 2 weeks."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to any residual dermatitis once daily in the evening, especially on areas where steroid use is limited.",
+                    "treatment_duration": "4\u20116 weeks as a steroid\u2011sparing maintenance option."
+                },
+                {
+                    "medication_name": "Prednisone oral tablets",
+                    "application_instructions": "If extensive erythema or severe flare, give 0.5\u202fmg/kg/day for 5 days, then taper over 3 days.",
+                    "treatment_duration": "Short course (\u22647\u202fdays) for acute severe exacerbation only."
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Use a fragrance\u2011free, pH\u2011balanced non\u2011soap cleanser (e.g., synthetic detergent) for hand washing; limit water exposure to <5\u202fminutes.",
+                "Apply a thick, fragrance\u2011free emollient (e.g., petrolatum\u2011based ointment) within 5\u202fminutes of hand washing, at least 3 times daily.",
+                "Use a barrier cream containing zinc oxide or dimethicone before any potential irritant exposure.",
+                "Wear cotton gloves under nitrile gloves when handling chemicals or wet work; change gloves frequently to keep hands dry."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify the specific allergen via patch testing and strictly avoid contact.",
+                "Avoid known irritants such as harsh detergents, solvents, and latex.",
+                "Maintain nail hygiene; keep nails short to reduce mechanical trauma.",
+                "Stay hydrated and use a humidifier in dry environments to reduce transepidermal water loss.",
+                "Educate patient on early signs of flare and proper application technique for topical agents."
+            ],
+            "emergency_escalation_criteria": [
+                "Development of pustules, crusting, increasing pain, or foul odor suggesting secondary bacterial infection.",
+                "Spread of dermatitis beyond the hands to forearms, wrists, or systemic involvement (fever, malaise).",
+                "No clinical improvement after 14 days of appropriate topical therapy.",
+                "Severe blistering or ulceration requiring wound care.",
+                "Rapid worsening despite adherence, indicating need for systemic immunosuppressive therapy or referral to dermatology."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Allergic Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Undetermined",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Follow-up Agent executed. Trajectory: EXACERBATING"
+    ],
+    "followup_assessment": {
+        "agent_name": "Follow-up Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Undetermined",
+        "quantitative_deltas": {
+            "days_elapsed": 7,
+            "baseline_area_cm2": 38.55,
+            "followup_area_cm2": 52.46,
+            "area_reduction_pct": -36.08,
+            "baseline_erythema": 142.34,
+            "followup_erythema": 147.05,
+            "erythema_reduction_pct": -3.31,
+            "healing_rate_cm2_day": -1.987,
+            "trajectory": "EXACERBATING",
+            "quantitative_summary": "Clinical worsening detected. Lesion surface area or erythema has expanded. Immediate escalation required."
+        },
+        "adaptive_plan": {
+            "clinical_assessment": "Exacerbating disease progression with increased lesion area despite good compliance and marked itch reduction.",
+            "protocol_action": "ESCALATE",
+            "adjusted_regimen": [
+                "Increase to medium-potency topical corticosteroid (e.g., triamcinolone 0.1% cream) twice daily"
+            ],
+            "next_followup_interval": "5 days",
+            "escalate_to_physician": true,
+            "physician_escalation_reason": "Lesion area expanded ~36% over 7 days despite adherence, indicating need for higher-potency therapy."
+        }
+    }
+}

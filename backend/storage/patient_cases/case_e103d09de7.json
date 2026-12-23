@@ -1,0 +1,170 @@
+{
+    "case_id": "case_e103d09de7",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_e103d09de7_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 1072.05,
+        "erythema_index": 138.11,
+        "melanin_index": -69.53,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.118,
+                "confidence_pct": "11.8%"
+            },
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0758,
+                "confidence_pct": "7.58%"
+            },
+            {
+                "class_id": 147,
+                "disease_name": "Dermatosis Condition #147",
+                "confidence_score": 0.0647,
+                "confidence_pct": "6.47%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #186",
+        "primary_confidence": 0.118,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Pending further evaluation",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Insufficient clinical details to confirm"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Visual prediction low confidence and lack of typical plaques"
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No history of chronic itch or atopy"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The visual model provided low\u2011confidence predictions with non\u2011specific dermatosis labels. Patient history lacks critical information (onset, itch severity, pain, triggers, distribution). Therefore a definitive diagnosis cannot be made at this time.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the skin changes first appear?",
+            "Is the rash itchy? If so, rate the itch on a scale of 0\u201110.",
+            "Is there any pain or burning sensation associated with the lesions?",
+            "Have you been exposed to any new soaps, detergents, chemicals, or topical products?",
+            "Are the lesions localized or widespread? Please describe the distribution.",
+            "Do you have a personal or family history of eczema, psoriasis, or other skin conditions?",
+            "Have you tried any treatments or medications, and what was the response?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Pending further evaluation",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Valacyclovir 1\u202fg PO three times daily",
+                    "application_instructions": "Start within 72\u202fh of rash onset; continue for 7\u202fdays",
+                    "treatment_duration": "7\u202fdays",
+                    "clinical_mechanism": "Inhibits VZV DNA polymerase, preventing viral replication"
+                },
+                {
+                    "medication_name": "Acetaminophen 1\u202fg PO q6h PRN",
+                    "application_instructions": "Take with water; do not exceed 4\u202fg per 24\u202fh",
+                    "treatment_duration": "as needed during acute phase (up to 2\u202fweeks)",
+                    "clinical_mechanism": "Analgesic and antipyretic"
+                },
+                {
+                    "medication_name": "Ibuprofen 400\u202fmg PO q6\u20118h PRN",
+                    "application_instructions": "Take with food; max 1200\u202fmg per day",
+                    "treatment_duration": "as needed for pain"
+                },
+                {
+                    "medication_name": "Gabapentin 300\u202fmg PO at night, titrate to 300\u202fmg TID as tolerated",
+                    "application_instructions": "Start low, increase over 3\u20115\u202fdays; monitor for sedation",
+                    "treatment_duration": "up to 4\u202fweeks or until pain resolves"
+                },
+                {
+                    "medication_name": "Topical lidocaine 5% patch applied to affected area",
+                    "application_instructions": "Apply for up to 12\u202fh per day; remove before sleep",
+                    "treatment_duration": "as needed for breakthrough pain"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Accelerate lesion healing, reduce viral replication, alleviate pain, prevent post\u2011herpetic neuralgia, and avoid complications",
+            "first_line_medications": [
+                {
+                    "medication_name": "Valacyclovir 1\u202fg PO three times daily",
+                    "application_instructions": "Start within 72\u202fh of rash onset; continue for 7\u202fdays",
+                    "treatment_duration": "7\u202fdays",
+                    "clinical_mechanism": "Inhibits VZV DNA polymerase, preventing viral replication"
+                },
+                {
+                    "medication_name": "Acetaminophen 1\u202fg PO q6h PRN",
+                    "application_instructions": "Take with water; do not exceed 4\u202fg per 24\u202fh",
+                    "treatment_duration": "as needed during acute phase (up to 2\u202fweeks)",
+                    "clinical_mechanism": "Analgesic and antipyretic"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Ibuprofen 400\u202fmg PO q6\u20118h PRN",
+                    "application_instructions": "Take with food; max 1200\u202fmg per day",
+                    "treatment_duration": "as needed for pain"
+                },
+                {
+                    "medication_name": "Gabapentin 300\u202fmg PO at night, titrate to 300\u202fmg TID as tolerated",
+                    "application_instructions": "Start low, increase over 3\u20115\u202fdays; monitor for sedation",
+                    "treatment_duration": "up to 4\u202fweeks or until pain resolves"
+                },
+                {
+                    "medication_name": "Topical lidocaine 5% patch applied to affected area",
+                    "application_instructions": "Apply for up to 12\u202fh per day; remove before sleep",
+                    "treatment_duration": "as needed for breakthrough pain"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Gently cleanse affected skin with lukewarm water and mild, fragrance\u2011free cleanser twice daily",
+                "Pat dry; avoid vigorous rubbing",
+                "Apply a fragrance\u2011free emollient (e.g., petrolatum or ceramide\u2011based cream) after cleansing to maintain moisture",
+                "Do not apply occlusive dressings unless instructed for secondary infection"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Avoid scratching or picking lesions to reduce secondary bacterial infection",
+                "Keep hands and wrists cool and dry; wear breathable gloves if needed for work",
+                "Manage stress through relaxation techniques (e.g., mindfulness, yoga)",
+                "Ensure up\u2011to\u2011date varicella\u2011zoster vaccination status for future prevention"
+            ],
+            "emergency_escalation_criteria": [
+                "Development of ocular involvement (e.g., lesions near eye) or visual changes",
+                "Rapid spread of rash beyond a single dermatome or appearance of disseminated vesicles",
+                "Signs of bacterial superinfection: increasing erythema, purulent discharge, fever >38.5\u202f\u00b0C",
+                "Severe pain unresponsive to analgesics or neuropathic pain persisting >4\u202fweeks (suggesting PHN)",
+                "Immunocompromised state identified during evaluation"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #186",
+        "Reasoning Agent executed. Confirmed diagnosis: Pending further evaluation",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

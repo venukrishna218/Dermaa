@@ -1,0 +1,171 @@
+{
+    "case_id": "case_02ac1fb3a0",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_02ac1fb3a0_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 1424.87,
+        "erythema_index": 140.08,
+        "melanin_index": -64.04,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0345,
+                "confidence_pct": "3.45%"
+            },
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0328,
+                "confidence_pct": "3.28%"
+            },
+            {
+                "class_id": 52,
+                "disease_name": "Dermatosis Condition #52",
+                "confidence_score": 0.0265,
+                "confidence_pct": "2.65%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #186",
+        "primary_confidence": 0.0345,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "confidence_score": 0.87,
+        "differential_diagnosis": [
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "High",
+                "ruling_out_rationale": "Similar exposure but allergic type more consistent with intense pruritus and delayed onset (4 days) rather than immediate burning."
+            },
+            {
+                "condition": "Acute Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Psoriasis is chronic, family history positive, and typically less pruritic; visual confidence was negligible."
+            },
+            {
+                "condition": "Atopic Dermatitis Flare",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Can present with acute itch but lacks clear trigger and family history; distribution atypical."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient reports an acute (<1 week) eruption after direct contact with industrial detergent/solvents, with severe itching (8/10) and moderate stinging. The irregular margins, high erythema index, and large surface area support a contact dermatitis pattern. The low\u2011confidence visual prediction is inconsistent with the clinical picture, and guidelines prioritize exposure history and symptom profile over uncertain image AI output.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Is the rash confined to the areas of direct contact or does it extend beyond?",
+            "Are there vesicles, papules, or weeping lesions present?",
+            "Has the patient used any protective gloves or barrier creams during exposure?",
+            "Did the symptoms begin immediately after exposure or after a latency period?",
+            "Any prior similar reactions to cleaning agents or other chemicals?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream (mid\u2011potency topical corticosteroid)",
+                    "application_instructions": "Apply a thin layer to affected hand and wrist skin twice daily (morning and evening); wash hands before application and allow to dry before dressing or glove use",
+                    "treatment_duration": "2\u202fweeks continuous, then taper to once daily for another 1\u20112\u202fweeks based on response",
+                    "clinical_mechanism": "Binds glucocorticoid receptors \u2192 \u2193 cytokine production, vasodilation, and leukocyte migration; suppresses T\u2011cell mediated allergic response"
+                },
+                {
+                    "medication_name": "Tacrolimus 0.1% ointment (topical calcineurin inhibitor)",
+                    "application_instructions": "Apply a pea\u2011sized amount to each affected area twice daily; can be used on thin skin or where steroid use is limited",
+                    "treatment_duration": "Up to 4\u202fweeks; continue as needed for maintenance after steroid taper",
+                    "clinical_mechanism": "Inhibits calcineurin \u2192 blocks T\u2011cell activation and release of inflammatory cytokines"
+                },
+                {
+                    "medication_name": "Ceramide\u2011rich moisturizer (e.g., CeraVe Healing Ointment)",
+                    "application_instructions": "Apply liberally to entire hand and wrist surface at least 3 times daily, especially after washing and before bedtime",
+                    "treatment_duration": "Throughout acute phase and long\u2011term maintenance"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier cream",
+                    "application_instructions": "Apply over clean skin before any potential irritant exposure (e.g., cleaning agents); reapply every 2\u20113\u202fhours as needed",
+                    "treatment_duration": "During exposure periods and for 2\u20113\u202fweeks while barrier healing"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet once daily",
+                    "application_instructions": "Take with water in the evening; may be taken with food to reduce gastric upset",
+                    "treatment_duration": "5\u20117\u202fdays or until pruritus is controlled"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Rapid reduction of inflammation and pruritus, restoration of skin barrier, prevention of secondary infection, and avoidance of future allergen exposure",
+            "first_line_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream (mid\u2011potency topical corticosteroid)",
+                    "application_instructions": "Apply a thin layer to affected hand and wrist skin twice daily (morning and evening); wash hands before application and allow to dry before dressing or glove use",
+                    "treatment_duration": "2\u202fweeks continuous, then taper to once daily for another 1\u20112\u202fweeks based on response",
+                    "clinical_mechanism": "Binds glucocorticoid receptors \u2192 \u2193 cytokine production, vasodilation, and leukocyte migration; suppresses T\u2011cell mediated allergic response"
+                },
+                {
+                    "medication_name": "Tacrolimus 0.1% ointment (topical calcineurin inhibitor)",
+                    "application_instructions": "Apply a pea\u2011sized amount to each affected area twice daily; can be used on thin skin or where steroid use is limited",
+                    "treatment_duration": "Up to 4\u202fweeks; continue as needed for maintenance after steroid taper",
+                    "clinical_mechanism": "Inhibits calcineurin \u2192 blocks T\u2011cell activation and release of inflammatory cytokines"
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Ceramide\u2011rich moisturizer (e.g., CeraVe Healing Ointment)",
+                    "application_instructions": "Apply liberally to entire hand and wrist surface at least 3 times daily, especially after washing and before bedtime",
+                    "treatment_duration": "Throughout acute phase and long\u2011term maintenance"
+                },
+                {
+                    "medication_name": "Zinc oxide 20% barrier cream",
+                    "application_instructions": "Apply over clean skin before any potential irritant exposure (e.g., cleaning agents); reapply every 2\u20113\u202fhours as needed",
+                    "treatment_duration": "During exposure periods and for 2\u20113\u202fweeks while barrier healing"
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet once daily",
+                    "application_instructions": "Take with water in the evening; may be taken with food to reduce gastric upset",
+                    "treatment_duration": "5\u20117\u202fdays or until pruritus is controlled"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Use a fragrance\u2011free, pH\u2011balanced cleanser (e.g., syndet bar) no more than twice daily",
+                "Pat skin dry; do not rub vigorously",
+                "Apply moisturizer within 3\u202fminutes of drying to lock in moisture",
+                "Wear cotton\u2011lined gloves for any wet work; change gloves frequently to keep skin dry",
+                "Avoid alcohol\u2011based hand sanitizers; use chlorhexidine\u2011free antiseptic wipes if needed"
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify specific allergen(s) via patch testing and eliminate contact (e.g., nickel\u2011free jewelry, latex\u2011free gloves)",
+                "Limit exposure to water and detergents; use protective gloves when cleaning or dishwashing",
+                "Keep fingernails short to reduce trauma from scratching",
+                "Avoid occlusive dressings unless using wet\u2011wrap therapy under medical supervision",
+                "Educate patient on early signs of flare and proper self\u2011care steps"
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema beyond hands/wrists or involvement of forearms",
+                "Development of pustules, crusting, or foul odor suggesting secondary bacterial infection",
+                "Fever \u226538\u202f\u00b0C, chills, or systemic malaise",
+                "Severe pain or burning unrelieved by analgesics",
+                "No clinical improvement after 2\u202fweeks of appropriate topical therapy",
+                "Signs of steroid\u2011induced skin atrophy or worsening despite taper"
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #186",
+        "Reasoning Agent executed. Confirmed diagnosis: Allergic Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

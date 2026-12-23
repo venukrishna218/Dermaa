@@ -1,0 +1,169 @@
+{
+    "case_id": "case_f0b08bcf9d",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_f0b08bcf9d_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "confidence_score": 0.78,
+        "differential_diagnosis": [
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "High",
+                "ruling_out_rationale": "Similar exposure profile but allergic type more consistent with severe pruritus and delayed onset (4\u202fdays)."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No personal/family atopy history and acute, localized presentation."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Absence of chronic course, plaque morphology, and family history; visual prediction was low confidence."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient presents with acute (4\u2011day) onset of a highly pruritic, erythematous, irregular\u2011margin rash localized to an area of 38.5\u202fcm\u00b2 after exposure to industrial detergent chemicals. Severe itch (8/10) and mild burning are classic for allergic contact dermatitis, especially when the trigger is a known sensitizer. The low\u2011confidence visual prediction (Dermatosis Condition #95) does not match the clinical picture, so it is overruled per guidelines.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Have you experienced similar skin reactions to detergents or other chemicals in the past?",
+            "Did you use any protective gloves or barrier creams during the exposure?",
+            "Is there any swelling, vesicle formation, or systemic symptoms (fever, malaise)?",
+            "Are there other areas of the body affected or is the rash confined to the contact site?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening).",
+                    "treatment_duration": "2 weeks continuous, then taper to every other day for 1 week if needed.",
+                    "clinical_mechanism": "High\u2011potency topical glucocorticoid that suppresses pro\u2011inflammatory cytokine production via glucocorticoid receptor\u2011mediated gene transcription."
+                },
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily; may be used if lower potency is preferred.",
+                    "treatment_duration": "2\u20133 weeks with gradual taper based on response.",
+                    "clinical_mechanism": "Medium\u2011potency topical corticosteroid that reduces inflammation by inhibiting phospholipase A2 and downstream eicosanoid synthesis."
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch.",
+                    "treatment_duration": "Throughout the acute phase (up to 4 weeks) and as needed for residual pruritus."
+                },
+                {
+                    "medication_name": "Petrolatum\u2011based occlusive moisturizer",
+                    "application_instructions": "Apply liberally over the entire hand surface after each cleansing and after steroid application; reapply at least 3 times daily.",
+                    "treatment_duration": "Daily for at least 8 weeks, then maintenance as needed."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to cleared or mildly affected skin twice daily as a steroid\u2011sparing maintenance option.",
+                    "treatment_duration": "Begin after initial steroid course (day 15) and continue for up to 6 months to maintain barrier integrity."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Resolve inflammation and pruritus, restore skin barrier function, and prevent recurrence of allergic contact dermatitis on the hands.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Clobetasol propionate 0.05% ointment",
+                    "application_instructions": "Apply a thin layer to affected palms and dorsal hands twice daily (morning and evening).",
+                    "treatment_duration": "2 weeks continuous, then taper to every other day for 1 week if needed.",
+                    "clinical_mechanism": "High\u2011potency topical glucocorticoid that suppresses pro\u2011inflammatory cytokine production via glucocorticoid receptor\u2011mediated gene transcription."
+                },
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily; may be used if lower potency is preferred.",
+                    "treatment_duration": "2\u20133 weeks with gradual taper based on response.",
+                    "clinical_mechanism": "Medium\u2011potency topical corticosteroid that reduces inflammation by inhibiting phospholipase A2 and downstream eicosanoid synthesis."
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control itch.",
+                    "treatment_duration": "Throughout the acute phase (up to 4 weeks) and as needed for residual pruritus."
+                },
+                {
+                    "medication_name": "Petrolatum\u2011based occlusive moisturizer",
+                    "application_instructions": "Apply liberally over the entire hand surface after each cleansing and after steroid application; reapply at least 3 times daily.",
+                    "treatment_duration": "Daily for at least 8 weeks, then maintenance as needed."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin layer to cleared or mildly affected skin twice daily as a steroid\u2011sparing maintenance option.",
+                    "treatment_duration": "Begin after initial steroid course (day 15) and continue for up to 6 months to maintain barrier integrity."
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse hands with lukewarm water and a fragrance\u2011free, non\u2011soap cleanser; limit exposure to <5\u202fminutes.",
+                "Pat skin dry gently; do not rub.",
+                "Within 3\u202fminutes of cleansing, apply a fragrance\u2011free emollient (e.g., ceramide\u2011containing cream) to lock in moisture.",
+                "Re\u2011apply occlusive moisturizer (petrolatum or thick ointment) at night and after any wet work.",
+                "Avoid alcohol\u2011based hand sanitizers; use barrier\u2011protective gloves (cotton liners under nitrile) when exposure to irritants is anticipated."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid the specific allergen(s) responsible for the contact dermatitis (e.g., nickel, fragrances, latex).",
+                "Wear protective gloves (nitrile with cotton liner) during occupational or household tasks involving chemicals or wet work.",
+                "Limit hand washing to essential occasions; use lukewarm water and mild cleansers.",
+                "Avoid hot water, abrasive scrubbing, and scented skin care products.",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids to support skin health."
+            ],
+            "emergency_escalation_criteria": [
+                "Development of pustules, increasing pain, or spreading erythema suggesting secondary bacterial infection.",
+                "Failure to show clinical improvement after 14\u202fdays of appropriate topical therapy.",
+                "Rapid expansion of dermatitis beyond the hands or involvement of mucous membranes.",
+                "Systemic symptoms such as fever, chills, or malaise.",
+                "Severe pruritus or pain unresponsive to antihistamines and topical steroids, requiring systemic therapy."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Allergic Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

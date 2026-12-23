@@ -1,0 +1,178 @@
+{
+    "case_id": "case_5f19cd9a7c",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_5f19cd9a7c_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 59.49,
+        "erythema_index": 144.66,
+        "melanin_index": -83.42,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0738,
+                "confidence_pct": "7.38%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0527,
+                "confidence_pct": "5.27%"
+            },
+            {
+                "class_id": 147,
+                "disease_name": "Dermatosis Condition #147",
+                "confidence_score": 0.0318,
+                "confidence_pct": "3.18%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0738,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Pending Evaluation",
+        "confidence_score": 0.0,
+        "differential_diagnosis": [
+            {
+                "condition": "Allergic Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Common acute pruritic rash; need exposure history"
+            },
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Med",
+                "ruling_out_rationale": "Irregular margins and erythema suggest irritant; need trigger info"
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Typically well\u2011demarcated plaques, not highly irregular margins"
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Chronic relapsing pattern; need chronic history"
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "Visual prediction has low confidence (7.38%) and lacks clinical correlation. Irregular margins and erythema could represent contact dermatitis or other inflammatory dermatoses. Without history of onset, itch, exposure, or distribution, we cannot confirm a specific diagnosis.",
+        "severity_stage": "Mild",
+        "clarification_questions": [
+            "When did the rash first appear?",
+            "Is the rash itchy, painful, or both? If itchy, rate severity on a 0\u201110 scale.",
+            "Have you been exposed to any new soaps, detergents, chemicals, plants, or metals?",
+            "Is the rash localized or widespread? Which body areas are involved?",
+            "Any prior history of eczema, psoriasis, or allergic skin reactions?",
+            "Have you started any new medications or supplements?",
+            "Do you have any systemic symptoms such as fever or joint pain?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Pending Evaluation",
+        "anatomical_site": "Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after cleansing; gently massage until fully absorbed.",
+                    "treatment_duration": "2\u20134 weeks, reassess at 2 weeks",
+                    "clinical_mechanism": "Low\u2011potency topical corticosteroid that reduces inflammatory cytokine production and vasodilation, providing antipruritic and anti\u2011edematous effects."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin film to affected skin twice daily; can be used on thin skin (e.g., wrists) and in areas where corticosteroids are undesirable.",
+                    "treatment_duration": "4\u20136 weeks, with reassessment at 4 weeks",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and release of inflammatory mediators without causing skin atrophy."
+                },
+                {
+                    "medication_name": "Urea 10% cream",
+                    "application_instructions": "Apply liberally to the entire hand and wrist surface once daily after bathing; reapply as needed for dryness.",
+                    "treatment_duration": "Continuous use for at least 4 weeks, then maintenance as needed",
+                    "clinical_mechanism": "Keratinolytic agent that hydrates stratum corneum by increasing water binding capacity and softening hyperkeratotic plaques."
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "Up to 2 weeks or until itch is controlled"
+                },
+                {
+                    "medication_name": "Acetaminophen 500\u202fmg oral tablet",
+                    "application_instructions": "Take 1\u20132 tablets every 4\u20136\u202fhours as needed for pain; do not exceed 3\u202fg per day.",
+                    "treatment_duration": "As needed for discomfort, not exceeding 7 days without reassessment"
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Achieve rapid reduction of inflammation and pruritus, restore skin barrier function, and prevent disease progression or secondary infection on the hands and wrists.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply a thin layer to affected areas twice daily (morning and evening) after cleansing; gently massage until fully absorbed.",
+                    "treatment_duration": "2\u20134 weeks, reassess at 2 weeks",
+                    "clinical_mechanism": "Low\u2011potency topical corticosteroid that reduces inflammatory cytokine production and vasodilation, providing antipruritic and anti\u2011edematous effects."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin film to affected skin twice daily; can be used on thin skin (e.g., wrists) and in areas where corticosteroids are undesirable.",
+                    "treatment_duration": "4\u20136 weeks, with reassessment at 4 weeks",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and release of inflammatory mediators without causing skin atrophy."
+                },
+                {
+                    "medication_name": "Urea 10% cream",
+                    "application_instructions": "Apply liberally to the entire hand and wrist surface once daily after bathing; reapply as needed for dryness.",
+                    "treatment_duration": "Continuous use for at least 4 weeks, then maintenance as needed",
+                    "clinical_mechanism": "Keratinolytic agent that hydrates stratum corneum by increasing water binding capacity and softening hyperkeratotic plaques."
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "Up to 2 weeks or until itch is controlled"
+                },
+                {
+                    "medication_name": "Acetaminophen 500\u202fmg oral tablet",
+                    "application_instructions": "Take 1\u20132 tablets every 4\u20136\u202fhours as needed for pain; do not exceed 3\u202fg per day.",
+                    "treatment_duration": "As needed for discomfort, not exceeding 7 days without reassessment"
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse with a mild, fragrance\u2011free syndet bar or liquid cleanser; avoid hot water and vigorous scrubbing.",
+                "Pat skin dry; apply emollient within 3\u202fminutes of drying to lock in moisture.",
+                "Use a petrolatum\u2011based ointment or thick cream (e.g., Aquaphor) at night for overnight barrier restoration.",
+                "Wear cotton gloves after applying emollient to enhance absorption, especially in dry environments."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify and avoid occupational or hobby\u2011related irritants (e.g., detergents, solvents, latex).",
+                "Use protective, non\u2011latex nitrile gloves when handling chemicals or performing wet work; keep gloves dry and change frequently.",
+                "Limit exposure to extreme temperatures; wear warm gloves in cold weather to prevent xerosis.",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids to support skin health.",
+                "Implement stress\u2011reduction techniques (e.g., mindfulness, regular exercise) as stress can exacerbate inflammatory dermatoses."
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid expansion of erythema or development of pustules, bullae, or ulceration suggesting secondary infection.",
+                "Increasing pain unresponsive to acetaminophen or new neuropathic pain characteristic of herpes zoster.",
+                "Systemic symptoms such as fever >38\u202f\u00b0C, chills, or malaise.",
+                "Signs of ocular involvement (e.g., peri\u2011ocular rash, visual changes) requiring urgent ophthalmology referral.",
+                "Failure to improve after 2 weeks of appropriate topical therapy or worsening despite adherence."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Pending Evaluation",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}

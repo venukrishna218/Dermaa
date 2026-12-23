@@ -1,0 +1,141 @@
+{
+    "case_id": "case_4b4b7c8d5d",
+    "status": "Longitudinal Review Complete",
+    "image_path": "storage\\uploads\\case_4b4b7c8d5d_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 38.55,
+        "erythema_index": 142.34,
+        "melanin_index": -56.87,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0481,
+                "confidence_pct": "4.81%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0308,
+                "confidence_pct": "3.08%"
+            },
+            {
+                "class_id": 181,
+                "disease_name": "Dermatosis Condition #181",
+                "confidence_score": 0.025,
+                "confidence_pct": "2.5%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0481,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Dermatosis Condition #95",
+        "confidence_score": 0.0481,
+        "differential_diagnosis": [
+            {
+                "condition": "Dermatosis Condition #186",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Secondary visual probability."
+            },
+            {
+                "condition": "Dermatosis Condition #181",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Secondary visual probability."
+            }
+        ],
+        "vision_overruled": false,
+        "clinical_rationale": "Clinical anamnesis is consistent with the primary visual presentation of Dermatosis Condition #95. No overriding acute external contraindications detected.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Has there been previous exposure to similar industrial cleaning chemicals?",
+            "Are lesions presenting on unexposed body sites (e.g., flexural creases)?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Static Formulary)",
+        "status": "Success",
+        "confirmed_diagnosis": "Dermatosis Condition #95",
+        "anatomical_site": "Palms and Dorsal Hands",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thinly twice daily.",
+                    "treatment_duration": "7 days",
+                    "clinical_mechanism": "Mild anti-inflammatory support."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Clear epidermal inflammation and resolve acute Dermatosis Condition #95.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Hydrocortisone 1% cream",
+                    "application_instructions": "Apply thinly twice daily.",
+                    "treatment_duration": "7 days",
+                    "clinical_mechanism": "Mild anti-inflammatory support."
+                }
+            ],
+            "adjunctive_medications": [],
+            "skin_barrier_protocol": [
+                "Apply hypoallergenic petrolatum-based emollient twice daily."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Avoid mechanical friction and direct chemical contact."
+            ],
+            "emergency_escalation_criteria": [
+                "Rapid spreading of erythema beyond the original margin.",
+                "Development of honey-colored crusting or purulent exudate (secondary impetiginization).",
+                "Systemic signs including fever, chills, or facial swelling."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Dermatosis Condition #95",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Dermatosis Condition #95",
+        "Treatment Agent executed. Safety firewall status: Passed",
+        "Follow-up Agent executed. Trajectory: STATIC_RECALCITRANT"
+    ],
+    "followup_assessment": {
+        "agent_name": "Follow-up & Progression Agent (Static Engine)",
+        "status": "Success",
+        "confirmed_diagnosis": "Dermatosis Condition #95",
+        "quantitative_deltas": {
+            "days_elapsed": 7,
+            "baseline_area_cm2": 38.55,
+            "followup_area_cm2": 38.55,
+            "area_reduction_pct": 0.0,
+            "baseline_erythema": 142.34,
+            "followup_erythema": 142.34,
+            "erythema_reduction_pct": 0.0,
+            "healing_rate_cm2_day": 0.0,
+            "trajectory": "STATIC_RECALCITRANT",
+            "quantitative_summary": "Minimal clinical change. Condition is refractory to initial first-line protocol."
+        },
+        "adaptive_plan": {
+            "clinical_assessment": "Lesion is clinically recalcitrant at Day 7 (Area delta: 0.0%). Condition has failed to respond to the initial regimen; alternative etiology or secondary contactant suspected.",
+            "protocol_action": "SWITCH",
+            "adjusted_regimen": [
+                "Transition from medium-potency topical steroid to calcineurin inhibitor or alternative class.",
+                "Schedule clinical evaluation if no regression is observed within 5 days."
+            ],
+            "next_followup_interval": "5 to 7 days",
+            "escalate_to_physician": true,
+            "physician_escalation_reason": "Refractory lesion demonstrating lack of response to first-line therapeutic protocol."
+        }
+    }
+}

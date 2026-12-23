@@ -1,0 +1,171 @@
+{
+    "case_id": "case_1e6a3440ad",
+    "status": "Baseline Complete",
+    "image_path": "storage\\uploads\\case_1e6a3440ad_t0.jpg",
+    "vision_biomarkers": {
+        "agent_name": "Vision Agent (Optimized ViT)",
+        "status": "Success",
+        "lesion_area_cm2": 59.49,
+        "erythema_index": 144.66,
+        "melanin_index": -83.42,
+        "margin_irregularity": "Highly Irregular",
+        "top_candidates": [
+            {
+                "class_id": 95,
+                "disease_name": "Dermatosis Condition #95",
+                "confidence_score": 0.0738,
+                "confidence_pct": "7.38%"
+            },
+            {
+                "class_id": 186,
+                "disease_name": "Dermatosis Condition #186",
+                "confidence_score": 0.0527,
+                "confidence_pct": "5.27%"
+            },
+            {
+                "class_id": 147,
+                "disease_name": "Dermatosis Condition #147",
+                "confidence_score": 0.0318,
+                "confidence_pct": "3.18%"
+            }
+        ],
+        "primary_visual_candidate": "Dermatosis Condition #95",
+        "primary_confidence": 0.0738,
+        "gap_feature_vector_dim": [
+            1,
+            768
+        ]
+    },
+    "clinical_diagnosis": {
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "confidence_score": 0.86,
+        "differential_diagnosis": [
+            {
+                "condition": "Irritant Contact Dermatitis",
+                "likelihood": "Medium",
+                "ruling_out_rationale": "Detergent exposure can cause irritant reactions; however, the intense pruritus and delayed onset (4\u20115 days) are more typical of an allergic mechanism."
+            },
+            {
+                "condition": "Atopic Dermatitis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "No personal or family atopic history, and the acute, localized eruption after a specific chemical exposure is atypical."
+            },
+            {
+                "condition": "Psoriasis",
+                "likelihood": "Low",
+                "ruling_out_rationale": "Absence of chronic course, family history, and the presence of severe itching (psoriasis is usually non\u2011pruritic) make psoriasis unlikely."
+            }
+        ],
+        "vision_overruled": true,
+        "clinical_rationale": "The patient presents with an acute (4\u2011day) eruption of a highly irregular, erythematous plaque covering ~60\u202fcm\u00b2, severe pruritus (8/10), and a clear temporal relationship to industrial detergent contact. This pattern aligns with allergic contact dermatitis, which typically manifests 1\u20117 days after exposure, is intensely pruritic, and shows irregular margins. The low\u2011confidence visual prediction of an unspecified dermatosis is inconsistent with the clinical picture, prompting overrule.",
+        "severity_stage": "Moderate",
+        "clarification_questions": [
+            "Have you experienced similar skin reactions to detergents or other chemicals in the past?",
+            "Did you use any protective gloves or barrier creams during the exposure?",
+            "Is there any swelling, vesiculation, or oozing from the affected area?",
+            "Do you have any systemic symptoms such as fever or malaise?",
+            "Are there any other areas of skin involvement beyond the described lesion?"
+        ]
+    },
+    "treatment_regimen": {
+        "agent_name": "Treatment Agent (Groq: openai/gpt-oss-120b)",
+        "status": "Success",
+        "confirmed_diagnosis": "Allergic Contact Dermatitis",
+        "anatomical_site": "Dorsal Hands and Wrists",
+        "safety_audit": {
+            "passed_audit": true,
+            "violations": [],
+            "warnings": [],
+            "safe_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected dorsal hands and wrists twice daily (morning and evening) after cleansing; gently massage until absorbed; do not occlude unless directed.",
+                    "treatment_duration": "2\u20114 weeks, then taper to once daily for 1\u20112 weeks based on response.",
+                    "clinical_mechanism": "Potent topical corticosteroid that suppresses cytokine production, reduces leukocyte infiltration, and stabilizes lysosomal membranes."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin film to the same areas once daily in the evening if steroid use is limited by side\u2011effects or for steroid\u2011sparing after 1\u20112 weeks of steroid therapy.",
+                    "treatment_duration": "Up to 8 weeks; can be continued intermittently for maintenance.",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and release of inflammatory mediators without causing skin atrophy."
+                },
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "As needed, up to 4 weeks; reassess need after 2 weeks."
+                },
+                {
+                    "medication_name": "Ceramide\u2011rich moisturizer (e.g., CeraVe Healing Ointment)",
+                    "application_instructions": "Apply liberally to cleansed skin 2\u20113 times daily, especially after each steroid application and before bedtime.",
+                    "treatment_duration": "Throughout the treatment course and long\u2011term maintenance."
+                },
+                {
+                    "medication_name": "Wet\u2011wrap therapy (optional)",
+                    "application_instructions": "After applying steroid, cover with a damp gauze layer followed by a dry cotton layer; wear for 12\u201124\u202fhours, then remove, cleanse, and re\u2011apply moisturizer.",
+                    "treatment_duration": "Up to 3 consecutive days if pruritus is severe or edema persists."
+                }
+            ]
+        },
+        "treatment_protocol": {
+            "therapeutic_goal": "Rapid reduction of inflammation and pruritus, restoration of skin barrier, prevention of recurrence, and avoidance of complications.",
+            "first_line_medications": [
+                {
+                    "medication_name": "Triamcinolone acetonide 0.1% cream",
+                    "application_instructions": "Apply a thin layer to affected dorsal hands and wrists twice daily (morning and evening) after cleansing; gently massage until absorbed; do not occlude unless directed.",
+                    "treatment_duration": "2\u20114 weeks, then taper to once daily for 1\u20112 weeks based on response.",
+                    "clinical_mechanism": "Potent topical corticosteroid that suppresses cytokine production, reduces leukocyte infiltration, and stabilizes lysosomal membranes."
+                },
+                {
+                    "medication_name": "Pimecrolimus 1% cream",
+                    "application_instructions": "Apply a thin film to the same areas once daily in the evening if steroid use is limited by side\u2011effects or for steroid\u2011sparing after 1\u20112 weeks of steroid therapy.",
+                    "treatment_duration": "Up to 8 weeks; can be continued intermittently for maintenance.",
+                    "clinical_mechanism": "Topical calcineurin inhibitor that blocks T\u2011cell activation and release of inflammatory mediators without causing skin atrophy."
+                }
+            ],
+            "adjunctive_medications": [
+                {
+                    "medication_name": "Cetirizine 10\u202fmg oral tablet",
+                    "application_instructions": "Take once daily with or without food to control pruritus.",
+                    "treatment_duration": "As needed, up to 4 weeks; reassess need after 2 weeks."
+                },
+                {
+                    "medication_name": "Ceramide\u2011rich moisturizer (e.g., CeraVe Healing Ointment)",
+                    "application_instructions": "Apply liberally to cleansed skin 2\u20113 times daily, especially after each steroid application and before bedtime.",
+                    "treatment_duration": "Throughout the treatment course and long\u2011term maintenance."
+                },
+                {
+                    "medication_name": "Wet\u2011wrap therapy (optional)",
+                    "application_instructions": "After applying steroid, cover with a damp gauze layer followed by a dry cotton layer; wear for 12\u201124\u202fhours, then remove, cleanse, and re\u2011apply moisturizer.",
+                    "treatment_duration": "Up to 3 consecutive days if pruritus is severe or edema persists."
+                }
+            ],
+            "skin_barrier_protocol": [
+                "Cleanse with a mild, fragrance\u2011free syndet cleanser using lukewarm water; avoid scrubbing.",
+                "Pat skin dry gently; do not rub.",
+                "Within 3\u202fminutes of cleansing, apply a ceramide\u2011rich moisturizer to lock in moisture.",
+                "Re\u2011apply moisturizer after each hand\u2011washing episode.",
+                "Avoid alcohol\u2011based sanitizers; use barrier\u2011protective hand rubs containing emollients if needed."
+            ],
+            "lifestyle_and_trigger_mitigation": [
+                "Identify the specific allergen via patch testing; strictly avoid contact with the identified substance.",
+                "Wear cotton, non\u2011latex gloves when handling potential irritants; change gloves frequently and keep hands dry.",
+                "Use fragrance\u2011free, dye\u2011free skin care and household products.",
+                "Limit exposure to hot water and prolonged soaking; use lukewarm water for hand washing.",
+                "Maintain adequate hydration and a balanced diet rich in omega\u20113 fatty acids.",
+                "Implement stress\u2011reduction techniques (e.g., mindfulness, regular exercise) as stress can exacerbate dermatitis."
+            ],
+            "emergency_escalation_criteria": [
+                "Development of pustules, crusting, increasing pain, or spreading erythema suggestive of secondary bacterial infection.",
+                "Systemic symptoms such as fever >38\u00b0C, chills, or malaise.",
+                "Worsening of lesions or pruritus after 2 weeks of appropriate therapy despite adherence.",
+                "Rapid expansion of edema or formation of bullae covering >10% of hand surface area.",
+                "Inability to perform activities of daily living due to pain or stiffness."
+            ]
+        }
+    },
+    "audit_trail": [
+        "Vision Agent executed. Primary visual finding: Dermatosis Condition #95",
+        "Reasoning Agent executed. Confirmed diagnosis: Allergic Contact Dermatitis",
+        "Treatment Agent executed. Safety firewall status: Passed"
+    ]
+}
